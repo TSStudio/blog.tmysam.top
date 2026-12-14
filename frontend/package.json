@@ -11,15 +11,15 @@
   "dependencies": {
     "dompurify": "^3.5.1",
     "katex": "^0.19.1",
-    "marked": "^18.4.0",
+    "marked": "^18.4.1",
     "vue": "^3.5.47",
-    "vue-router": "^5.6.1"
+    "vue-router": "^5.7.0"
   },
   "devDependencies": {
     "@types/dompurify": "^3.2.0",
     "@vitejs/plugin-vue": "^6.1.1",
     "typescript": "6.0.3",
-    "vite": "^8.4.1",
-    "vue-tsc": "^3.3.14"
+    "vite": "^8.4.2",
+    "vue-tsc": "^3.4.1"
   }
 }
